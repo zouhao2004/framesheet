@@ -1,0 +1,20 @@
+# 依赖与运行期数据
+node_modules/
+server/node_modules/
+server/data/
+server/data-*/
+server/settings.json
+
+# 构建产物（通过 GitHub Releases 分发，不提交二进制）
+release/
+*.zip
+*.sha256
+
+# PoC 运行产物与大型测试素材（脚本可自动再生成）
+poc/out/
+poc/fixtures/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.log

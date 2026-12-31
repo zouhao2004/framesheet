@@ -1,0 +1,26 @@
+{
+  "name": "framesheet-server",
+  "version": "1.1.0",
+  "description": "帧序拼图 FrameSheet 服务端：X/本地视频解析、预览抽帧、合成导出、全局设置与主题底图接口",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "start:open": "node scripts/start-app.mjs",
+    "start:test": "node scripts/start-test-server.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "robustness": "node scripts/robustness-test.mjs",
+    "feature": "node scripts/feature-test.mjs",
+    "m4-tests": "node scripts/m4-acceptance-test.mjs",
+    "x-check": "node scripts/x-adapter-check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "sharp": "^0.35.6",
+    "undici": "^8.14.1"
+  }
+}
